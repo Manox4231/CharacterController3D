@@ -55,11 +55,6 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (cambiarVista.WasPressedThisFrame())
-        {
-            firstPerson=!firstPerson;
-            modelo.SetActive(!firstPerson);
-        }
         GirarCamara();
         MoverPersonaje();
         ActualizarCamara();
